@@ -1,0 +1,16 @@
+C:\Users\Aisha\source\repos\Shihahmedova3\Shihahmedova3\bin\Debug\Shihahmedova3.exe.config
+C:\Users\Aisha\source\repos\Shihahmedova3\Shihahmedova3\bin\Debug\Shihahmedova3.exe
+C:\Users\Aisha\source\repos\Shihahmedova3\Shihahmedova3\bin\Debug\Shihahmedova3.pdb
+C:\Users\Aisha\source\repos\Shihahmedova3\Shihahmedova3\bin\Debug\EntityFramework.dll
+C:\Users\Aisha\source\repos\Shihahmedova3\Shihahmedova3\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Aisha\source\repos\Shihahmedova3\Shihahmedova3\bin\Debug\EntityFramework.xml
+C:\Users\Aisha\source\repos\Shihahmedova3\Shihahmedova3\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Aisha\source\repos\Shihahmedova3\Shihahmedova3\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\Aisha\source\repos\Shihahmedova3\Shihahmedova3\obj\Debug\Shihahmedova3.csproj.AssemblyReference.cache
+C:\Users\Aisha\source\repos\Shihahmedova3\Shihahmedova3\obj\Debug\Shihahmedova3.Properties.Resources.resources
+C:\Users\Aisha\source\repos\Shihahmedova3\Shihahmedova3\obj\Debug\Shihahmedova3.csproj.GenerateResource.cache
+C:\Users\Aisha\source\repos\Shihahmedova3\Shihahmedova3\obj\Debug\Shihahmedova3.csproj.CoreCompileInputs.cache
+C:\Users\Aisha\source\repos\Shihahmedova3\Shihahmedova3\obj\Debug\Shihahmedova3.csproj.CopyComplete
+C:\Users\Aisha\source\repos\Shihahmedova3\Shihahmedova3\obj\Debug\Shihahmedova3.exe
+C:\Users\Aisha\source\repos\Shihahmedova3\Shihahmedova3\obj\Debug\Shihahmedova3.pdb
+C:\Users\Aisha\source\repos\Shihahmedova3\Shihahmedova3\obj\Debug\Shihahmedova3.Form1.resources
